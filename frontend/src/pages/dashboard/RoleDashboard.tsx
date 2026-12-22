@@ -137,7 +137,6 @@ const QUICK_ACTIONS: Record<Persona, { label: string; icon: string; page: string
   pharmacist: [
     { label: "Pharmacy Overview", icon: "💊", page: "pharmacy-overview" },
     { label: "OP Dispense", icon: "🧾", page: "pharmacy-op-dispense" },
-    { label: "IP Dispense", icon: "📦", page: "pharmacy-ip-dispense" },
     { label: "Inventory / Stock", icon: "🗃️", page: "pharmacy-inventory" },
     { label: "Purchase & GRN", icon: "🚚", page: "pharmacy-purchases" },
     { label: "Pharmacy Reports", icon: "📊", page: "pharmacy-reports" },
@@ -155,7 +154,6 @@ const QUICK_ACTIONS: Record<Persona, { label: string; icon: string; page: string
     { label: "Billing Overview", icon: "💳", page: "billing-overview" },
     { label: "Patient Bills & Payments", icon: "🧾", page: "billing-patient-bills" },
     { label: "Create Invoice", icon: "➕", page: "billing-create-invoice" },
-    { label: "IP Discharge Billing", icon: "🏥", page: "billing-ip-discharge" },
     { label: "Advances & Refunds", icon: "🔁", page: "billing-advances-refunds" },
     { label: "Invoices", icon: "📄", page: "billing-invoices" },
     { label: "Revenue Reports", icon: "📊", page: "billing-module-collections" },
