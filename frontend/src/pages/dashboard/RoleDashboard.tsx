@@ -118,7 +118,6 @@ const QUICK_ACTIONS: Record<Persona, { label: string; icon: string; page: string
   nurse: [
     { label: "Nursing Station", icon: "💉", page: "nurse-station" },
     { label: "Inpatient Patients", icon: "🛏️", page: "inpatient-patients" },
-    { label: "Bed Management", icon: "🏨", page: "bed-management" },
     { label: "Inpatient Admission", icon: "➕", page: "ip-admission" },
     { label: "Discharge Summary", icon: "📄", page: "discharge-summary" },
     { label: "Emergency Worklist", icon: "🚑", page: "emergency-worklist" },
@@ -131,7 +130,6 @@ const QUICK_ACTIONS: Record<Persona, { label: string; icon: string; page: string
     { label: "Doctor Scheduling", icon: "🩺", page: "op-desk" },
     { label: "Re-visit", icon: "🔄", page: "readmit" },
     { label: "Patient Journey", icon: "🗺️", page: "patient-journey" },
-    { label: "Bed Management", icon: "🛏️", page: "bed-management" },
     { label: "Emergency Worklist", icon: "🚑", page: "emergency-worklist" },
   ],
   pharmacist: [
